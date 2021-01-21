@@ -1,4 +1,13 @@
 Welcome to the CLI wiki!
 
-Access to doxygen documentation directly on github:
-https://htmlpreview.github.io/?https://raw.githubusercontent.com/Alexis-ROYER/CLI/master/web/doxygen/html/main.html
+Original website: http://alexis.royer.free.fr/CLI/
+
+# Documentation links
+
+User guide:
+- original website: http://alexis.royer.free.fr/CLI/user-guide/cli-user-guide.html
+- directly on github (not optimal display): https://htmlpreview.github.io/?https://github.com/Alexis-ROYER/CLI/blob/master/web/user-guide/cli-user-guide.html
+
+C++ doxygen documentation:
+- original website: http://alexis.royer.free.fr/CLI/doxygen/html/index.html
+- directly on github: https://htmlpreview.github.io/?https://github.com/Alexis-ROYER/CLI/blob/master/web/doxygen/html/main.html
